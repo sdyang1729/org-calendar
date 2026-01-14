@@ -1,0 +1,244 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Oxygen,
+    Ubuntu, Cantarell, Fira Sans, Droid Sans, Helvetica Neue, sans-serif;
+  height: 100%;
+  background: #f5f5f5;
+}
+
+button {
+  padding: 8px 16px;
+  background: #3788d8;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  background: #2868a8;
+}
+
+button:active {
+  background: #1a4d7a;
+}
+
+/* FullCalendar custom styling */
+.fc {
+  font-size: 14px;
+  max-width: 100%;
+}
+
+.fc-event {
+  cursor: pointer;
+  border-radius: 3px;
+  color: black !important;
+}
+
+.fc-event-title,
+.fc-event-time {
+  color: black !important;
+}
+
+.fc-daygrid-day {
+  border: 2px solid #ccc !important;
+}
+
+.fc-daygrid-day:hover {
+  background-color: #fafafa;
+}
+
+/* Make date numbers bold */
+.fc-daygrid-day-top {
+  font-weight: bold;
+}
+
+.fc-daygrid-day-number {
+  font-weight: bold;
+}
+
+/* Highlight selected date */
+.fc-daygrid-day.selected-date {
+  background-color: #ffe0f0 !important;  /* Light pink */
+  border: 2px solid #ff69b4 !important;  /* Hot pink border */
+}
+
+/* Ensure date container is visible and properly styled */
+.fc-daygrid-day-top {
+  display: block !important;
+}
+
+.fc-daygrid-day-number {
+  display: inline-block !important;
+}
+
+.fc-toolbar {
+  background: white;
+  padding: 15px;
+  border-radius: 5px;
+  margin-bottom: 15px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.fc-view-harness {
+  background: white;
+  border-radius: 5px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+/* Custom event colors */
+.fc-event-emphasis-high {
+  background-color: yellow !important;
+  color: red !important;
+  font-weight: bold !important;
+  border-color: red !important;
+}
+
+.fc-event-emphasis-medium {
+  background-color: transparent !important;
+  color: red !important;
+  font-weight: bold !important;
+  border-color: red !important;
+}
+
+.fc-event-emphasis-low {
+  background-color: transparent !important;
+  color: orange !important;
+  font-weight: bold !important;
+  border-color: orange !important;
+}
+
+/* Rainbow colors for weekday column headers - full cell */
+/* Sunday - Red */
+.fc-col-header-cell:nth-child(1) {
+  background-color: #FF0000 !important;
+}
+.fc-col-header-cell:nth-child(1) .fc-col-header-cell-cushion {
+  color: white !important;
+  font-weight: bold;
+}
+
+/* Monday - Orange */
+.fc-col-header-cell:nth-child(2) {
+  background-color: #FF8C00 !important;
+}
+.fc-col-header-cell:nth-child(2) .fc-col-header-cell-cushion {
+  color: white !important;
+  font-weight: bold;
+}
+
+/* Tuesday - Yellow */
+.fc-col-header-cell:nth-child(3) {
+  background-color: #FFD700 !important;
+}
+.fc-col-header-cell:nth-child(3) .fc-col-header-cell-cushion {
+  color: black !important;
+  font-weight: bold;
+}
+
+/* Wednesday - Green */
+.fc-col-header-cell:nth-child(4) {
+  background-color: #32CD32 !important;
+}
+.fc-col-header-cell:nth-child(4) .fc-col-header-cell-cushion {
+  color: white !important;
+  font-weight: bold;
+}
+
+/* Thursday - Blue */
+.fc-col-header-cell:nth-child(5) {
+  background-color: #1E90FF !important;
+}
+.fc-col-header-cell:nth-child(5) .fc-col-header-cell-cushion {
+  color: white !important;
+  font-weight: bold;
+}
+
+/* Friday - Indigo */
+.fc-col-header-cell:nth-child(6) {
+  background-color: #4B0082 !important;
+}
+.fc-col-header-cell:nth-child(6) .fc-col-header-cell-cushion {
+  color: white !important;
+  font-weight: bold;
+}
+
+/* Saturday - Violet */
+.fc-col-header-cell:nth-child(7) {
+  background-color: #9400D3 !important;
+}
+.fc-col-header-cell:nth-child(7) .fc-col-header-cell-cushion {
+  color: white !important;
+  font-weight: bold;
+}
+
+/* Week view (timeGrid) has an extra column for time axis, so we need offset by 1 */
+/* Sunday - Red (2nd column in week view) */
+.fc-timegrid .fc-col-header-cell:nth-child(2) {
+  background-color: #FF0000 !important;
+}
+.fc-timegrid .fc-col-header-cell:nth-child(2) .fc-col-header-cell-cushion {
+  color: white !important;
+  font-weight: bold;
+}
+
+/* Monday - Orange */
+.fc-timegrid .fc-col-header-cell:nth-child(3) {
+  background-color: #FF8C00 !important;
+}
+.fc-timegrid .fc-col-header-cell:nth-child(3) .fc-col-header-cell-cushion {
+  color: white !important;
+  font-weight: bold;
+}
+
+/* Tuesday - Yellow */
+.fc-timegrid .fc-col-header-cell:nth-child(4) {
+  background-color: #FFD700 !important;
+}
+.fc-timegrid .fc-col-header-cell:nth-child(4) .fc-col-header-cell-cushion {
+  color: black !important;
+  font-weight: bold;
+}
+
+/* Wednesday - Green */
+.fc-timegrid .fc-col-header-cell:nth-child(5) {
+  background-color: #32CD32 !important;
+}
+.fc-timegrid .fc-col-header-cell:nth-child(5) .fc-col-header-cell-cushion {
+  color: white !important;
+  font-weight: bold;
+}
+
+/* Thursday - Blue */
+.fc-timegrid .fc-col-header-cell:nth-child(6) {
+  background-color: #1E90FF !important;
+}
+.fc-timegrid .fc-col-header-cell:nth-child(6) .fc-col-header-cell-cushion {
+  color: white !important;
+  font-weight: bold;
+}
+
+/* Friday - Indigo */
+.fc-timegrid .fc-col-header-cell:nth-child(7) {
+  background-color: #4B0082 !important;
+}
+.fc-timegrid .fc-col-header-cell:nth-child(7) .fc-col-header-cell-cushion {
+  color: white !important;
+  font-weight: bold;
+}
+
+/* Saturday - Violet */
+.fc-timegrid .fc-col-header-cell:nth-child(8) {
+  background-color: #9400D3 !important;
+}
+.fc-timegrid .fc-col-header-cell:nth-child(8) .fc-col-header-cell-cushion {
+  color: white !important;
+  font-weight: bold;
+}
