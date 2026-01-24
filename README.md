@@ -46,7 +46,7 @@ These will be installed automatically if you use `use-package` with `:straight t
   :straight (org-calendar
              :type git
              :host github
-             :repo "username/org-calendar")  ; Update with actual repo
+             :repo "sdyang1729/org-calendar")
   :bind ("C-c d" . org-calendar-open)
   :custom
   ;; REQUIRED: Set your dailies directory
