@@ -61,7 +61,7 @@ These will be installed automatically if you use `use-package` with `:straight t
 
 #### Using package.el
 
-If org-calendar is available on MELPA (check availability):
+(For future reference) If org-calendar is available on MELPA (Check availability. It is not available at the moment.):
 
 ```elisp
 (use-package org-calendar
